@@ -1,0 +1,2 @@
+Sentinel: while this file exists, translate_write.py exits early and does NOT create *_kr.md copies.
+Delete this file to re-enable automatic Korean translation copies on Write/Edit.

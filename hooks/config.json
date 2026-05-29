@@ -1,0 +1,7 @@
+{
+  "lm_studio_url": "http://localhost:1234/v1",
+  "timeout": 120,
+  "model": null,
+  "context_max_tokens": 200000,
+  "context_warn_threshold_pct": 50
+}
